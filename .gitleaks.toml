@@ -14,6 +14,7 @@ paths = [
   '''(?:^|/)CHANGELOG\.md$''',
 ]
 
+
 [[rules]]
 id = "lh-client-ennead"
 description = "Placeholder / client firm name must not appear in public trees"
