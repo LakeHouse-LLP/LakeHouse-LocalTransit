@@ -14,11 +14,6 @@ paths = [
   '''(?:^|/)CHANGELOG\.md$''',
 ]
 
-# BART publishes this demo key publicly (see tools/sources/bart.py header).
-# Fingerprint-scoped so no other finding is suppressed.
-fingerprints = [
-  "d92f65d479d952e9e78fd68d23346195bf0b065e:tools/sources/bart.py:generic-api-key:15",
-]
 
 [[rules]]
 id = "lh-client-ennead"
