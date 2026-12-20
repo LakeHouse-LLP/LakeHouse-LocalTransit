@@ -64,6 +64,7 @@ Desktop.ini
 # Test / tool output
 actionlint-*.txt
 lychee-out.md
+lychee/out.md
 results.sarif
 scorecard-*.json
 
