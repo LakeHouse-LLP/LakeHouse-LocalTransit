@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2
+
+### Patch Changes
+
+- [#17](https://github.com/LakeHouse-LLP/LakeHouse-LocalTransit/pull/17) [`459b775`](https://github.com/LakeHouse-LLP/LakeHouse-LocalTransit/commit/459b77533432724124fec85d097756f949e8be74) Thanks [@zsenarchitect](https://github.com/zsenarchitect)! - Regenerate CITATION.cff title, drop committed lychee report, sync action pins, and allowlist the public BART demo key fingerprint so guards pass on every PR.
+
 ## 0.2.1
 
 ### Patch Changes
